@@ -9,7 +9,7 @@ Robust cross-platform scripts for configuring Claude Code authentication when en
 
 ## Overview
 
-These scripts provide an interactive, user-friendly setup process for Claude Code authentication, supporting both subscription-based and API key-based access patterns. Built for enterprise-grade reliability with comprehensive error handling, credential validation, and secure environment variable management.
+These scripts provide an interactive, user-friendly setup process for Claude Code authentication, supporting both subscription-based and API key-based access patterns. It includes error handling, credential validation, and careful handling of environment variables.
 
 ### Key Features
 
@@ -17,8 +17,8 @@ These scripts provide an interactive, user-friendly setup process for Claude Cod
 - **Interactive guided setup**: Step-by-step prompts with validation and helpful error messages
 - **Multiple authentication methods**: Supports subscriptions, API keys, OAuth tokens, and cloud providers
 - **Secure credential management**: Proper environment variable handling with backup and rollback
-- **Production-ready**: Comprehensive error handling, logging, and verification steps
-- **Enterprise-grade documentation**: Clear instructions for troubleshooting and advanced configurations
+- **Careful by default**: Error handling, logging, and verification steps
+- **Documentation**: Instructions for troubleshooting and advanced configurations
 
 ## Authentication Architecture
 
